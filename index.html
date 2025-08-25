@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="main-container">
+        <div id="settings-container">
+            <input type="color" id="color-picker">
+            <select id="select-scheme">
+                <option value="Monochrome">Monochrome</option>
+                <option value="Monochrome-dark">Monochrome-dark</option>
+                <option value="Monochrome-light">Monochrome-light</option>
+                <option value="Analogic">Analogic</option>
+                <option value="Complement">Complement</option>
+                <option value="Analogic-complement">Analogic-complement</option>
+                <option value="Triad">Triad</option>
+            </select>
+            <button id="generate-button">Get color scheme</button>
+        </div>
+
+        <div id="colors-container">
+            <div class="single-color">
+                <img id="color-1" class="color-pic" src="">
+                <p id="hex-1"></p>
+            </div>
+
+            <div class="single-color">
+                <img id="color-2" class="color-pic" src="">
+                <p id="hex-2"></p>
+            </div>           
+            
+            <div class="single-color">
+                <img id="color-3" class="color-pic" src="">
+                <p id="hex-3"></p>
+            </div>             
+
+            <div class="single-color">
+                <img id="color-4" class="color-pic" src="">
+                <p id="hex-4"></p>
+            </div>
+
+            <div class="single-color">
+                <img id="color-5" class="color-pic" src="">
+                <p id="hex-5"></p>
+            </div>
+        </div>
+    </div>
+    <div id="audio-container">
+        <h1>Press Play!</h1>
+        <audio id="audio" src="sound/PinkPantheress - Take me home (Official Audio).mp3" controls></audio>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
